@@ -1,4 +1,5 @@
 # Willkommen im Wiki
+![test](https://raw.githubusercontent.com/Andrija34/wikitest/main/creative_coding.jpg)
 Dies ist ein Test-Wiki für das GitHub-Wiki-Feature.
 Der folgende Code stammt aus unserem Gist und stellt eine einfache HTML-Seite dar:
 
