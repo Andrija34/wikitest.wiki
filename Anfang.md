@@ -13,4 +13,6 @@ Der folgende Code stammt aus unserem Gist und stellt eine einfache HTML-Seite da
 <body>
     <h1>Willkommen auf meiner Gist-Seite!</h1>
 </body>
+<script src="https://gist.github.com/Andrija34/d858eb44ab98a7333f04e0cf510cf240.js"></script>
+    <img src="creative_coding.jpg" alt="Bild">
 </html>
